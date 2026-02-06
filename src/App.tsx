@@ -18,7 +18,7 @@ import { ParentSettings } from './pages/parent/Settings';
 
 function App() {
   return (
-    <BrowserRouter basename="/cursive-galaxy">
+    <BrowserRouter basename="/galaxy-of-cursive">
       <ThemeProvider>
         <Routes>
           {/* Splash and onboarding */}

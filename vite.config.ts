@@ -4,7 +4,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/cursive-galaxy/',
+  base: '/galaxy-of-cursive/',
   plugins: [
     react(),
     VitePWA({
@@ -18,7 +18,7 @@ export default defineConfig({
         background_color: '#0f0f23',
         display: 'standalone',
         orientation: 'portrait-primary',
-        start_url: '/cursive-galaxy/',
+        start_url: '/galaxy-of-cursive/',
         icons: [
           {
             src: 'icons/icon-192.svg',
