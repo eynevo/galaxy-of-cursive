@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a3e"/>
+      <stop offset="100%" style="stop-color:#0f0f23"/>
+    </linearGradient>
+    <linearGradient id="star" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fbbf24"/>
+      <stop offset="100%" style="stop-color:#f59e0b"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="512" height="512" rx="100" fill="url(#bg)"/>
+  <!-- Stars background -->
+  <circle cx="80" cy="80" r="4" fill="#fff" opacity="0.6"/>
+  <circle cx="420" cy="120" r="3" fill="#fff" opacity="0.5"/>
+  <circle cx="130" cy="420" r="4" fill="#fff" opacity="0.4"/>
+  <circle cx="450" cy="380" r="2.5" fill="#fff" opacity="0.5"/>
+  <circle cx="60" cy="260" r="3" fill="#fff" opacity="0.3"/>
+  <circle cx="380" cy="450" r="3" fill="#fff" opacity="0.4"/>
+  <circle cx="200" cy="50" r="2" fill="#fff" opacity="0.5"/>
+  <circle cx="480" cy="250" r="2.5" fill="#fff" opacity="0.4"/>
+  <!-- Cursive letter C with glow -->
+  <path d="M200 180 Q120 180 100 256 Q80 340 170 370 Q220 385 270 355"
+        stroke="#8b5cf6" stroke-width="24" fill="none" stroke-linecap="round" filter="url(#glow)"/>
+  <!-- Big star -->
+  <path d="M380 120 L395 170 L450 170 L408 205 L420 260 L380 225 L340 260 L352 205 L310 170 L365 170 Z"
+        fill="url(#star)" filter="url(#glow)"/>
+  <!-- Sparkles -->
+  <circle cx="340" cy="300" r="8" fill="#ec4899" opacity="0.8"/>
+  <circle cx="400" cy="350" r="5" fill="#06b6d4" opacity="0.8"/>
+  <circle cx="280" cy="420" r="6" fill="#10b981" opacity="0.7"/>
+</svg>

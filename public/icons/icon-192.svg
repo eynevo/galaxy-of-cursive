@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a3e"/>
+      <stop offset="100%" style="stop-color:#0f0f23"/>
+    </linearGradient>
+    <linearGradient id="star" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fbbf24"/>
+      <stop offset="100%" style="stop-color:#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="192" height="192" rx="40" fill="url(#bg)"/>
+  <!-- Stars -->
+  <circle cx="30" cy="30" r="2" fill="#fff" opacity="0.6"/>
+  <circle cx="160" cy="45" r="1.5" fill="#fff" opacity="0.5"/>
+  <circle cx="50" cy="160" r="2" fill="#fff" opacity="0.4"/>
+  <circle cx="170" cy="140" r="1" fill="#fff" opacity="0.5"/>
+  <circle cx="25" cy="100" r="1.5" fill="#fff" opacity="0.3"/>
+  <!-- Cursive letter C -->
+  <path d="M75 70 Q50 70 45 96 Q40 125 65 135 Q80 140 95 130"
+        stroke="#8b5cf6" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- Big star -->
+  <path d="M140 50 L145 65 L160 65 L148 75 L152 90 L140 80 L128 90 L132 75 L120 65 L135 65 Z"
+        fill="url(#star)"/>
+  <!-- Sparkles -->
+  <circle cx="130" cy="110" r="3" fill="#ec4899"/>
+  <circle cx="150" cy="130" r="2" fill="#06b6d4"/>
+</svg>
